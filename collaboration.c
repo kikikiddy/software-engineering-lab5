@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    puts("Workspace A: addition ready by B (member-b).");
+    puts("Workspace A: addition ready by B(member-b).");
     puts("Workspace B: subtraction ready.");
     puts("Workspace B: collision line edited by B.");
     puts("Workspace A: collision line edited by A.");
